@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.stockceram.ui.controller.ProductsController"
+      styleClass="page-root" spacing="16">
+    <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+    <!-- Header -->
+    <HBox alignment="CENTER_LEFT" spacing="12">
+        <Label text="📦 Gestion des Produits" styleClass="page-title"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="+ Nouveau Produit" onAction="#showAddProductDialog"
+                styleClass="btn-primary" fx:id="btnAddProduct"/>
+        <Button text="📥 Ajuster Stock" onAction="#showStockAdjustDialog"
+                styleClass="btn-secondary"/>
+    </HBox>
+
+    <!-- Toolbar: Search + filters -->
+    <HBox spacing="12" alignment="CENTER_LEFT" styleClass="toolbar">
+        <TextField fx:id="searchField" promptText="🔍 Rechercher (nom, référence...)"
+                   prefWidth="280" onKeyReleased="#onSearch"/>
+        <ComboBox fx:id="categoryFilter" promptText="Catégorie" prefWidth="180"
+                  onAction="#onCategoryFilter"/>
+        <ComboBox fx:id="stockFilter" promptText="Stock" prefWidth="150"
+                  onAction="#onStockFilter"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label fx:id="totalLabel" styleClass="count-label"/>
+    </HBox>
+
+    <!-- Products Table -->
+    <TableView fx:id="productsTable" VBox.vgrow="ALWAYS" tableMenuButtonVisible="true">
+        <columns>
+            <TableColumn fx:id="colRef" text="Référence" prefWidth="100"/>
+            <TableColumn fx:id="colName" text="Nom du Produit" prefWidth="200"/>
+            <TableColumn fx:id="colCategory" text="Catégorie" prefWidth="150"/>
+            <TableColumn fx:id="colQty" text="Qté Stock" prefWidth="90"/>
+            <TableColumn fx:id="colUnit" text="Unité" prefWidth="70"/>
+            <TableColumn fx:id="colMinAlert" text="Alerte Min" prefWidth="80"/>
+            <TableColumn fx:id="colPurchasePrice" text="Prix Achat" prefWidth="90"/>
+            <TableColumn fx:id="colSellingPrice" text="Prix Vente" prefWidth="90"/>
+            <TableColumn fx:id="colMargin" text="Marge %" prefWidth="80"/>
+            <TableColumn fx:id="colSupplier" text="Fournisseur" prefWidth="130"/>
+            <TableColumn fx:id="colStatus" text="Statut" prefWidth="80"/>
+            <TableColumn fx:id="colActions" text="Actions" prefWidth="120"/>
+        </columns>
+        <placeholder>
+            <Label text="Aucun produit trouvé" styleClass="empty-label"/>
+        </placeholder>
+    </TableView>
+
+    <!-- Pagination -->
+    <HBox alignment="CENTER">
+        <Pagination fx:id="pagination" pageCount="1" />
+    </HBox>
+
+</VBox>

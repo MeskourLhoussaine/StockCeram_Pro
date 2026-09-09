@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.stockceram.ui.controller.SalesController"
+      styleClass="page-root" spacing="16">
+    <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="12">
+        <Label text="🧾 Gestion des Ventes" styleClass="page-title"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="+ Nouvelle Vente" onAction="#showNewSaleDialog" styleClass="btn-primary"/>
+    </HBox>
+
+    <HBox spacing="12" alignment="CENTER_LEFT" styleClass="toolbar">
+        <DatePicker fx:id="fromDate" promptText="Date début"/>
+        <DatePicker fx:id="toDate" promptText="Date fin"/>
+        <Button text="Filtrer" onAction="#filterByDate" styleClass="btn-secondary"/>
+        <TextField fx:id="searchInvoice" promptText="🔍 N° Facture..." prefWidth="200"
+                   onKeyReleased="#onSearch"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label fx:id="totalSalesLabel" styleClass="count-label"/>
+        <Label fx:id="totalRevenueLabel" styleClass="count-label"/>
+    </HBox>
+
+    <TableView fx:id="salesTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colInvoice"   text="N° Facture"    prefWidth="130"/>
+            <TableColumn fx:id="colDate"      text="Date"          prefWidth="150"/>
+            <TableColumn fx:id="colCashier"   text="Caissier"      prefWidth="130"/>
+            <TableColumn fx:id="colClient"    text="Client"        prefWidth="140"/>
+            <TableColumn fx:id="colTotal"     text="Total (MAD)"   prefWidth="110"/>
+            <TableColumn fx:id="colPayment"   text="Paiement"      prefWidth="100"/>
+            <TableColumn fx:id="colStatus"    text="Statut"        prefWidth="90"/>
+            <TableColumn fx:id="colActions"   text="Actions"       prefWidth="130"/>
+        </columns>
+        <placeholder>
+            <Label text="Aucune vente enregistrée"/>
+        </placeholder>
+    </TableView>
+
+    <HBox alignment="CENTER">
+        <Pagination fx:id="pagination" pageCount="1"/>
+    </HBox>
+</VBox>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.stockceram.ui.controller.UsersController"
+      styleClass="page-root" spacing="16">
+    <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="12">
+        <Label text="👤 Gestion des Utilisateurs" styleClass="page-title"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="+ Nouvel Utilisateur" onAction="#showAddDialog" styleClass="btn-primary"/>
+    </HBox>
+
+    <HBox spacing="12" alignment="CENTER_LEFT" styleClass="toolbar">
+        <TextField fx:id="searchField" promptText="🔍 Rechercher..." prefWidth="260"
+                   onKeyReleased="#onSearch"/>
+        <ComboBox fx:id="roleFilter" promptText="Rôle" prefWidth="160" onAction="#onRoleFilter"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label fx:id="totalLabel" styleClass="count-label"/>
+    </HBox>
+
+    <TableView fx:id="usersTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colUsername"  text="Nom d'utilisateur" prefWidth="150"/>
+            <TableColumn fx:id="colFullName"  text="Nom Complet"       prefWidth="200"/>
+            <TableColumn fx:id="colRole"      text="Rôle"              prefWidth="100"/>
+            <TableColumn fx:id="colEmail"     text="Email"             prefWidth="200"/>
+            <TableColumn fx:id="colPhone"     text="Téléphone"         prefWidth="130"/>
+            <TableColumn fx:id="colStatus"    text="Statut"            prefWidth="90"/>
+            <TableColumn fx:id="colCreated"   text="Créé le"           prefWidth="130"/>
+            <TableColumn fx:id="colActions"   text="Actions"           prefWidth="120"/>
+        </columns>
+        <placeholder>
+            <Label text="Aucun utilisateur trouvé"/>
+        </placeholder>
+    </TableView>
+
+</VBox>

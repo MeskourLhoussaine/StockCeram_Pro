@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.chart.*?>
+
+<ScrollPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.stockceram.ui.controller.DashboardController"
+            fitToWidth="true"
+            styleClass="dashboard-scroll">
+
+    <VBox spacing="24" styleClass="dashboard-root">
+        <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+        <!-- Page title -->
+        <HBox alignment="CENTER_LEFT">
+            <Label text="Tableau de Bord" styleClass="page-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="🔄 Actualiser" onAction="#refresh" styleClass="btn-secondary"/>
+        </HBox>
+
+        <!-- KPI Cards Row -->
+        <HBox spacing="16">
+            <!-- Revenue Today -->
+            <VBox styleClass="kpi-card, kpi-blue" HBox.hgrow="ALWAYS">
+                <padding><Insets top="20" bottom="20" left="20" right="20"/></padding>
+                <Label text="💰 Chiffre du Jour" styleClass="kpi-label"/>
+                <Label fx:id="dailyRevenueLabel" text="0,00 MAD" styleClass="kpi-value"/>
+                <Label fx:id="dailySalesLabel" text="0 ventes" styleClass="kpi-sub"/>
+            </VBox>
+            <!-- Monthly Revenue -->
+            <VBox styleClass="kpi-card, kpi-green" HBox.hgrow="ALWAYS">
+                <padding><Insets top="20" bottom="20" left="20" right="20"/></padding>
+                <Label text="📅 Chiffre du Mois" styleClass="kpi-label"/>
+                <Label fx:id="monthlyRevenueLabel" text="0,00 MAD" styleClass="kpi-value"/>
+                <Label fx:id="monthlySalesLabel" text="0 ventes" styleClass="kpi-sub"/>
+            </VBox>
+            <!-- Products -->
+            <VBox styleClass="kpi-card, kpi-orange" HBox.hgrow="ALWAYS">
+                <padding><Insets top="20" bottom="20" left="20" right="20"/></padding>
+                <Label text="📦 Produits" styleClass="kpi-label"/>
+                <Label fx:id="totalProductsLabel" text="0" styleClass="kpi-value"/>
+                <Label fx:id="lowStockLabel" text="0 en stock faible" styleClass="kpi-sub-alert"/>
+            </VBox>
+            <!-- Suppliers -->
+            <VBox styleClass="kpi-card, kpi-purple" HBox.hgrow="ALWAYS">
+                <padding><Insets top="20" bottom="20" left="20" right="20"/></padding>
+                <Label text="🏭 Fournisseurs" styleClass="kpi-label"/>
+                <Label fx:id="totalSuppliersLabel" text="0" styleClass="kpi-value"/>
+                <Label text="Actifs" styleClass="kpi-sub"/>
+            </VBox>
+        </HBox>
+
+        <!-- Charts and Tables Row -->
+        <HBox spacing="16">
+            <!-- Revenue Chart -->
+            <VBox styleClass="card" HBox.hgrow="ALWAYS">
+                <padding><Insets top="16" bottom="16" left="16" right="16"/></padding>
+                <Label text="Évolution du CA (12 mois)" styleClass="card-title"/>
+                <BarChart fx:id="revenueChart" prefHeight="280" animated="false">
+                    <xAxis><CategoryAxis label="Mois"/></xAxis>
+                    <yAxis><NumberAxis label="MAD"/></yAxis>
+                </BarChart>
+            </VBox>
+
+            <!-- Low Stock Alert -->
+            <VBox styleClass="card" prefWidth="320">
+                <padding><Insets top="16" bottom="16" left="16" right="16"/></padding>
+                <Label text="⚠ Stock Faible" styleClass="card-title-alert"/>
+                <TableView fx:id="lowStockTable" prefHeight="280">
+                    <columns>
+                        <TableColumn fx:id="colLowStockRef" text="Réf." prefWidth="80"/>
+                        <TableColumn fx:id="colLowStockName" text="Produit" prefWidth="130"/>
+                        <TableColumn fx:id="colLowStockQty" text="Qté" prefWidth="60"/>
+                        <TableColumn fx:id="colLowStockMin" text="Min." prefWidth="50"/>
+                    </columns>
+                    <placeholder><Label text="Aucun stock faible 🎉"/></placeholder>
+                </TableView>
+            </VBox>
+        </HBox>
+
+        <!-- Bottom Row: Top products + Recent sales -->
+        <HBox spacing="16">
+            <!-- Top Products -->
+            <VBox styleClass="card" HBox.hgrow="ALWAYS">
+                <padding><Insets top="16" bottom="16" left="16" right="16"/></padding>
+                <Label text="🏆 Top Produits" styleClass="card-title"/>
+                <TableView fx:id="topProductsTable" prefHeight="200">
+                    <columns>
+                        <TableColumn fx:id="colTopRef" text="Réf." prefWidth="80"/>
+                        <TableColumn fx:id="colTopName" text="Produit" prefWidth="180"/>
+                        <TableColumn fx:id="colTopSold" text="Qté vendue" prefWidth="100"/>
+                        <TableColumn fx:id="colTopRevenue" text="CA (MAD)" prefWidth="100"/>
+                    </columns>
+                    <placeholder><Label text="Aucune vente enregistrée"/></placeholder>
+                </TableView>
+            </VBox>
+
+            <!-- Recent Sales -->
+            <VBox styleClass="card" HBox.hgrow="ALWAYS">
+                <padding><Insets top="16" bottom="16" left="16" right="16"/></padding>
+                <Label text="🧾 Dernières Ventes" styleClass="card-title"/>
+                <TableView fx:id="recentSalesTable" prefHeight="200">
+                    <columns>
+                        <TableColumn fx:id="colSaleNum" text="N° Facture" prefWidth="120"/>
+                        <TableColumn fx:id="colSaleDate" text="Date" prefWidth="130"/>
+                        <TableColumn fx:id="colSaleCashier" text="Caissier" prefWidth="120"/>
+                        <TableColumn fx:id="colSaleTotal" text="Total (MAD)" prefWidth="100"/>
+                    </columns>
+                    <placeholder><Label text="Aucune vente récente"/></placeholder>
+                </TableView>
+            </VBox>
+        </HBox>
+
+    </VBox>
+</ScrollPane>

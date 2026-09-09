@@ -1,0 +1,501 @@
+2026-09-09T19:35:51.060+01:00  INFO 5436 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Starting StockCeramApplication using Java 21.0.8 with PID 5436 (C:\Users\Meskour\Downloads\StockCeram_Pro\target\classes started by Meskour in C:\Users\Meskour\Downloads\StockCeram_Pro)
+2026-09-09T19:35:51.172+01:00 DEBUG 5436 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-09-09T19:35:51.176+01:00  INFO 5436 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-09-09T19:35:54.150+01:00  INFO 5436 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-09T19:35:54.357+01:00  INFO 5436 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 193 ms. Found 7 JPA repository interfaces.
+2026-09-09T19:35:55.971+01:00  INFO 5436 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-09-09T19:35:55.991+01:00  INFO 5436 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-09T19:35:55.992+01:00  INFO 5436 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-09-09T19:35:56.150+01:00  INFO 5436 --- [StockCeram Pro] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-09-09T19:35:56.150+01:00  INFO 5436 --- [StockCeram Pro] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4793 ms
+2026-09-09T19:35:56.935+01:00  INFO 5436 --- [StockCeram Pro] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-09-09T19:35:57.051+01:00  INFO 5436 --- [StockCeram Pro] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-09-09T19:35:57.122+01:00  INFO 5436 --- [StockCeram Pro] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-09-09T19:35:57.650+01:00  INFO 5436 --- [StockCeram Pro] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-09T19:35:57.691+01:00  INFO 5436 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Starting...
+2026-09-09T19:35:57.998+01:00  INFO 5436 --- [StockCeram Pro] [main] com.zaxxer.hikari.pool.HikariPool        : StockCeramPool - Added connection org.postgresql.jdbc.PgConnection@12e007be
+2026-09-09T19:35:58.002+01:00  INFO 5436 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Start completed.
+2026-09-09T19:36:00.115+01:00  INFO 5436 --- [StockCeram Pro] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-09T19:36:00.395+01:00  INFO 5436 --- [StockCeram Pro] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T19:36:00.888+01:00  INFO 5436 --- [StockCeram Pro] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-09T19:36:03.723+01:00  WARN 5436 --- [StockCeram Pro] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-09T19:36:04.221+01:00  INFO 5436 --- [StockCeram Pro] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6115b4a0, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4a57cec1, org.springframework.security.web.context.SecurityContextHolderFilter@6799243b, org.springframework.security.web.header.HeaderWriterFilter@715ab10f, org.springframework.web.filter.CorsFilter@2cd9bff2, org.springframework.security.web.authentication.logout.LogoutFilter@7c5f244c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@2203fa4c, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@a674645, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@4c40aed1, org.springframework.security.web.session.SessionManagementFilter@444d2bb6, org.springframework.security.web.access.ExceptionTranslationFilter@5c4e96ec, org.springframework.security.web.access.intercept.AuthorizationFilter@1497efcc]
+2026-09-09T19:36:04.564+01:00  WARN 5436 --- [StockCeram Pro] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-09-09T19:36:04.570+01:00  INFO 5436 --- [StockCeram Pro] [main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T19:36:04.572+01:00  INFO 5436 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown initiated...
+2026-09-09T19:36:04.580+01:00  INFO 5436 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown completed.
+2026-09-09T19:36:04.601+01:00  INFO 5436 --- [StockCeram Pro] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-09-09T19:36:04.625+01:00 ERROR 5436 --- [StockCeram Pro] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-09-09T19:36:25.391+01:00  INFO 24164 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Starting StockCeramApplication using Java 21.0.8 with PID 24164 (C:\Users\Meskour\Downloads\StockCeram_Pro\target\classes started by Meskour in C:\Users\Meskour\Downloads\StockCeram_Pro)
+2026-09-09T19:36:25.393+01:00 DEBUG 24164 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-09-09T19:36:25.396+01:00  INFO 24164 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-09-09T19:36:27.859+01:00  INFO 24164 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-09T19:36:28.181+01:00  INFO 24164 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 304 ms. Found 7 JPA repository interfaces.
+2026-09-09T19:36:30.139+01:00  INFO 24164 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-09-09T19:36:30.175+01:00  INFO 24164 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-09T19:36:30.175+01:00  INFO 24164 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-09-09T19:36:30.393+01:00  INFO 24164 --- [StockCeram Pro] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-09-09T19:36:30.395+01:00  INFO 24164 --- [StockCeram Pro] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4814 ms
+2026-09-09T19:36:31.031+01:00  INFO 24164 --- [StockCeram Pro] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-09-09T19:36:31.165+01:00  INFO 24164 --- [StockCeram Pro] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-09-09T19:36:31.262+01:00  INFO 24164 --- [StockCeram Pro] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-09-09T19:36:31.905+01:00  INFO 24164 --- [StockCeram Pro] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-09T19:36:31.977+01:00  INFO 24164 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Starting...
+2026-09-09T19:36:32.457+01:00  INFO 24164 --- [StockCeram Pro] [main] com.zaxxer.hikari.pool.HikariPool        : StockCeramPool - Added connection org.postgresql.jdbc.PgConnection@6736f40f
+2026-09-09T19:36:32.460+01:00  INFO 24164 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Start completed.
+2026-09-09T19:36:35.524+01:00  INFO 24164 --- [StockCeram Pro] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-09T19:36:35.909+01:00  INFO 24164 --- [StockCeram Pro] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T19:36:36.648+01:00  INFO 24164 --- [StockCeram Pro] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-09T19:36:41.117+01:00  WARN 24164 --- [StockCeram Pro] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-09T19:36:41.760+01:00  INFO 24164 --- [StockCeram Pro] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@555bb408, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4c1c9116, org.springframework.security.web.context.SecurityContextHolderFilter@3325afbc, org.springframework.security.web.header.HeaderWriterFilter@4ba97a4, org.springframework.web.filter.CorsFilter@1cdf48b9, org.springframework.security.web.authentication.logout.LogoutFilter@a22be4c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@544b0bd2, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5a0b3704, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1ce4f3ac, org.springframework.security.web.session.SessionManagementFilter@23abf9c9, org.springframework.security.web.access.ExceptionTranslationFilter@16ec1438, org.springframework.security.web.access.intercept.AuthorizationFilter@1bd051c4]
+2026-09-09T19:36:42.247+01:00  INFO 24164 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-09-09T19:36:42.264+01:00  INFO 24164 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Started StockCeramApplication in 18.11 seconds (process running for 19.545)
+2026-09-09T19:36:42.410+01:00  INFO 24164 --- [StockCeram Pro] [main] com.stockceram.config.DataInitializer    : Users already exist, skipping initialization.
+2026-09-09T19:36:42.441+01:00  WARN 24164 --- [StockCeram Pro] [JavaFX-Launcher] javafx                                   : Unsupported JavaFX configuration: classes were loaded from 'unnamed module @4b9e255'
+2026-09-09T19:36:55.301+01:00  INFO 24164 --- [StockCeram Pro] [JavaFX Application Thread] c.s.ui.controller.LoginController        : User logged in: admin [ADMIN]
+2026-09-09T19:36:55.364+01:00 ERROR 24164 --- [StockCeram Pro] [JavaFX Application Thread] c.s.ui.controller.MainController         : Error loading view: /fxml/Dashboard.fxml
+
+javafx.fxml.LoadException: 
+/C:/Users/Meskour/Downloads/StockCeram_Pro/target/classes/fxml/Dashboard.fxml:78
+
+	at javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2722) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2700) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531) ~[javafx-fxml-21.0.1-win.jar:na]
+	at com.stockceram.ui.controller.MainController.loadView(MainController.java:174) ~[classes/:na]
+	at com.stockceram.ui.controller.MainController.showDashboard(MainController.java:90) ~[classes/:na]
+	at com.stockceram.ui.controller.MainController.initialize(MainController.java:84) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) ~[javafx-base-21.0.1-win.jar:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2688) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531) ~[javafx-fxml-21.0.1-win.jar:na]
+	at com.stockceram.ui.controller.LoginController.openMainWindow(LoginController.java:112) ~[classes/:na]
+	at com.stockceram.ui.controller.LoginController.lambda$handleLogin$0(LoginController.java:77) ~[classes/:na]
+	at java.base/java.util.Optional.ifPresent(Optional.java:178) ~[na:na]
+	at com.stockceram.ui.controller.LoginController.lambda$handleLogin$1(LoginController.java:74) ~[classes/:na]
+	at com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:456) ~[javafx-graphics-21.0.1-win.jar:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) ~[na:na]
+	at com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:455) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.win.WinApplication._runLoop(Native Method) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) ~[javafx-graphics-21.0.1-win.jar:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: java.lang.IllegalArgumentException: Unable to coerce  Graphique évolution CA — ADMIN uniquement  to class javafx.scene.Node.
+	at com.sun.javafx.fxml.BeanAdapter.coerce(BeanAdapter.java:497) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader$ValueElement.getListValue(FXMLLoader.java:820) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader$ValueElement.processCharacters(FXMLLoader.java:892) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.processCharacters(FXMLLoader.java:2982) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2659) ~[javafx-fxml-21.0.1-win.jar:na]
+	... 26 common frames omitted
+
+2026-09-09T19:37:22.596+01:00 ERROR 24164 --- [StockCeram Pro] [JavaFX Application Thread] c.s.ui.controller.MainController         : Error loading view: /fxml/Dashboard.fxml
+
+javafx.fxml.LoadException: 
+/C:/Users/Meskour/Downloads/StockCeram_Pro/target/classes/fxml/Dashboard.fxml:78
+
+	at javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2722) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2700) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531) ~[javafx-fxml-21.0.1-win.jar:na]
+	at com.stockceram.ui.controller.MainController.loadView(MainController.java:174) ~[classes/:na]
+	at com.stockceram.ui.controller.MainController.showDashboard(MainController.java:90) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) ~[javafx-base-21.0.1-win.jar:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1855) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1726) ~[javafx-fxml-21.0.1-win.jar:na]
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49) ~[javafx-base-21.0.1-win.jar:na]
+	at javafx.event.Event.fireEvent(Event.java:198) ~[javafx-base-21.0.1-win.jar:na]
+	at javafx.scene.Node.fireEvent(Node.java:8875) ~[javafx-graphics-21.0.1-win.jar:na]
+	at javafx.scene.control.Button.fire(Button.java:203) ~[javafx-controls-21.0.1-win.jar:na]
+	at com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:207) ~[javafx-controls-21.0.1-win.jar:na]
+	at com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274) ~[javafx-controls-21.0.1-win.jar:na]
+	at com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54) ~[javafx-base-21.0.1-win.jar:na]
+	at javafx.event.Event.fireEvent(Event.java:198) ~[javafx-base-21.0.1-win.jar:na]
+	at javafx.scene.Scene$MouseHandler.process(Scene.java:3984) ~[javafx-graphics-21.0.1-win.jar:na]
+	at javafx.scene.Scene.processMouseEvent(Scene.java:1890) ~[javafx-graphics-21.0.1-win.jar:na]
+	at javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2708) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301) ~[javafx-graphics-21.0.1-win.jar:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) ~[na:na]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.View.handleMouseEvent(View.java:551) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.View.notifyMouse(View.java:937) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.win.WinApplication._runLoop(Native Method) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) ~[javafx-graphics-21.0.1-win.jar:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: java.lang.IllegalArgumentException: Unable to coerce  Graphique évolution CA — ADMIN uniquement  to class javafx.scene.Node.
+	at com.sun.javafx.fxml.BeanAdapter.coerce(BeanAdapter.java:497) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader$ValueElement.getListValue(FXMLLoader.java:820) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader$ValueElement.processCharacters(FXMLLoader.java:892) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.processCharacters(FXMLLoader.java:2982) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2659) ~[javafx-fxml-21.0.1-win.jar:na]
+	... 58 common frames omitted
+
+2026-09-09T19:39:41.796+01:00  INFO 24164 --- [StockCeram Pro] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T19:39:41.801+01:00  INFO 24164 --- [StockCeram Pro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown initiated...
+2026-09-09T19:39:41.820+01:00  INFO 24164 --- [StockCeram Pro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown completed.
+2026-09-09T19:39:47.930+01:00  INFO 22372 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Starting StockCeramApplication using Java 21.0.8 with PID 22372 (C:\Users\Meskour\Downloads\StockCeram_Pro\target\classes started by Meskour in C:\Users\Meskour\Downloads\StockCeram_Pro)
+2026-09-09T19:39:47.933+01:00 DEBUG 22372 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-09-09T19:39:47.943+01:00  INFO 22372 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-09-09T19:39:49.924+01:00  INFO 22372 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-09T19:39:50.119+01:00  INFO 22372 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 177 ms. Found 7 JPA repository interfaces.
+2026-09-09T19:39:53.440+01:00  INFO 22372 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-09-09T19:39:53.459+01:00  INFO 22372 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-09T19:39:53.460+01:00  INFO 22372 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-09-09T19:39:53.603+01:00  INFO 22372 --- [StockCeram Pro] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-09-09T19:39:53.604+01:00  INFO 22372 --- [StockCeram Pro] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5532 ms
+2026-09-09T19:39:54.040+01:00  INFO 22372 --- [StockCeram Pro] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-09-09T19:39:54.139+01:00  INFO 22372 --- [StockCeram Pro] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-09-09T19:39:54.203+01:00  INFO 22372 --- [StockCeram Pro] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-09-09T19:39:54.685+01:00  INFO 22372 --- [StockCeram Pro] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-09T19:39:54.733+01:00  INFO 22372 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Starting...
+2026-09-09T19:39:55.115+01:00  INFO 22372 --- [StockCeram Pro] [main] com.zaxxer.hikari.pool.HikariPool        : StockCeramPool - Added connection org.postgresql.jdbc.PgConnection@34f23816
+2026-09-09T19:39:55.119+01:00  INFO 22372 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Start completed.
+2026-09-09T19:39:57.646+01:00  INFO 22372 --- [StockCeram Pro] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-09T19:39:57.893+01:00  INFO 22372 --- [StockCeram Pro] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T19:39:58.492+01:00  INFO 22372 --- [StockCeram Pro] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-09T19:40:02.174+01:00  WARN 22372 --- [StockCeram Pro] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-09T19:40:02.670+01:00  INFO 22372 --- [StockCeram Pro] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7c5f244c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4ad667c8, org.springframework.security.web.context.SecurityContextHolderFilter@2ab0114a, org.springframework.security.web.header.HeaderWriterFilter@28816098, org.springframework.web.filter.CorsFilter@77cfbbba, org.springframework.security.web.authentication.logout.LogoutFilter@7d352874, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@29820c06, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@345b515e, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@67b9b79c, org.springframework.security.web.session.SessionManagementFilter@41496617, org.springframework.security.web.access.ExceptionTranslationFilter@5ab0b773, org.springframework.security.web.access.intercept.AuthorizationFilter@12a4937c]
+2026-09-09T19:40:03.128+01:00  INFO 22372 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-09-09T19:40:03.146+01:00  INFO 22372 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Started StockCeramApplication in 16.187 seconds (process running for 17.255)
+2026-09-09T19:40:03.318+01:00  INFO 22372 --- [StockCeram Pro] [main] com.stockceram.config.DataInitializer    : Users already exist, skipping initialization.
+2026-09-09T19:40:03.392+01:00  WARN 22372 --- [StockCeram Pro] [JavaFX-Launcher] javafx                                   : Unsupported JavaFX configuration: classes were loaded from 'unnamed module @4b9e255'
+2026-09-09T19:40:21.735+01:00  INFO 22372 --- [StockCeram Pro] [JavaFX Application Thread] c.s.ui.controller.LoginController        : User logged in: admin [ADMIN]
+2026-09-09T19:40:21.915+01:00 ERROR 22372 --- [StockCeram Pro] [JavaFX Application Thread] c.s.ui.controller.MainController         : Error loading view: /fxml/Dashboard.fxml
+
+javafx.fxml.LoadException: 
+/C:/Users/Meskour/Downloads/StockCeram_Pro/target/classes/fxml/Dashboard.fxml
+
+	at javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2722) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2692) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531) ~[javafx-fxml-21.0.1-win.jar:na]
+	at com.stockceram.ui.controller.MainController.loadView(MainController.java:174) ~[classes/:na]
+	at com.stockceram.ui.controller.MainController.showDashboard(MainController.java:90) ~[classes/:na]
+	at com.stockceram.ui.controller.MainController.initialize(MainController.java:84) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) ~[javafx-base-21.0.1-win.jar:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2688) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531) ~[javafx-fxml-21.0.1-win.jar:na]
+	at com.stockceram.ui.controller.LoginController.openMainWindow(LoginController.java:112) ~[classes/:na]
+	at com.stockceram.ui.controller.LoginController.lambda$handleLogin$0(LoginController.java:77) ~[classes/:na]
+	at java.base/java.util.Optional.ifPresent(Optional.java:178) ~[na:na]
+	at com.stockceram.ui.controller.LoginController.lambda$handleLogin$1(LoginController.java:74) ~[classes/:na]
+	at com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:456) ~[javafx-graphics-21.0.1-win.jar:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) ~[na:na]
+	at com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:455) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.win.WinApplication._runLoop(Native Method) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) ~[javafx-graphics-21.0.1-win.jar:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: java.lang.reflect.InvocationTargetException: null
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:115) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) ~[javafx-base-21.0.1-win.jar:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2688) ~[javafx-fxml-21.0.1-win.jar:na]
+	... 26 common frames omitted
+Caused by: java.lang.NullPointerException: Cannot invoke "javafx.scene.control.TableColumn.setCellValueFactory(javafx.util.Callback)" because "this.colAnnualYear" is null
+	at com.stockceram.ui.controller.DashboardController.setupTables(DashboardController.java:195) ~[classes/:na]
+	at com.stockceram.ui.controller.DashboardController.initialize(DashboardController.java:98) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	... 33 common frames omitted
+
+2026-09-09T19:41:46.321+01:00  INFO 22372 --- [StockCeram Pro] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T19:41:46.324+01:00  INFO 22372 --- [StockCeram Pro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown initiated...
+2026-09-09T19:41:46.336+01:00  INFO 22372 --- [StockCeram Pro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown completed.
+2026-09-09T19:41:52.075+01:00  INFO 4364 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Starting StockCeramApplication using Java 21.0.8 with PID 4364 (C:\Users\Meskour\Downloads\StockCeram_Pro\target\classes started by Meskour in C:\Users\Meskour\Downloads\StockCeram_Pro)
+2026-09-09T19:41:52.077+01:00 DEBUG 4364 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-09-09T19:41:52.080+01:00  INFO 4364 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-09-09T19:41:54.885+01:00  INFO 4364 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-09T19:41:55.080+01:00  INFO 4364 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 180 ms. Found 7 JPA repository interfaces.
+2026-09-09T19:41:56.669+01:00  INFO 4364 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-09-09T19:41:56.688+01:00  INFO 4364 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-09T19:41:56.689+01:00  INFO 4364 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-09-09T19:41:56.828+01:00  INFO 4364 --- [StockCeram Pro] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-09-09T19:41:56.829+01:00  INFO 4364 --- [StockCeram Pro] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4570 ms
+2026-09-09T19:41:57.275+01:00  INFO 4364 --- [StockCeram Pro] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-09-09T19:41:57.377+01:00  INFO 4364 --- [StockCeram Pro] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-09-09T19:41:57.438+01:00  INFO 4364 --- [StockCeram Pro] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-09-09T19:41:57.942+01:00  INFO 4364 --- [StockCeram Pro] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-09T19:41:57.997+01:00  INFO 4364 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Starting...
+2026-09-09T19:41:58.496+01:00  INFO 4364 --- [StockCeram Pro] [main] com.zaxxer.hikari.pool.HikariPool        : StockCeramPool - Added connection org.postgresql.jdbc.PgConnection@45571cfc
+2026-09-09T19:41:58.503+01:00  INFO 4364 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Start completed.
+2026-09-09T19:42:01.007+01:00  INFO 4364 --- [StockCeram Pro] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-09T19:42:01.321+01:00  INFO 4364 --- [StockCeram Pro] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T19:42:01.993+01:00  INFO 4364 --- [StockCeram Pro] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-09T19:42:05.150+01:00  WARN 4364 --- [StockCeram Pro] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-09T19:42:05.770+01:00  INFO 4364 --- [StockCeram Pro] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1cdf48b9, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1ce4f3ac, org.springframework.security.web.context.SecurityContextHolderFilter@544b0bd2, org.springframework.security.web.header.HeaderWriterFilter@62d743a4, org.springframework.web.filter.CorsFilter@1497efcc, org.springframework.security.web.authentication.logout.LogoutFilter@37ee58cf, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@444d2bb6, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@68300fe2, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3cab5869, org.springframework.security.web.session.SessionManagementFilter@744f4027, org.springframework.security.web.access.ExceptionTranslationFilter@4ba97a4, org.springframework.security.web.access.intercept.AuthorizationFilter@3be76b8d]
+2026-09-09T19:42:06.260+01:00  INFO 4364 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-09-09T19:42:06.281+01:00  INFO 4364 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Started StockCeramApplication in 15.275 seconds (process running for 16.26)
+2026-09-09T19:42:06.448+01:00  INFO 4364 --- [StockCeram Pro] [main] com.stockceram.config.DataInitializer    : Users already exist, skipping initialization.
+2026-09-09T19:42:06.489+01:00  WARN 4364 --- [StockCeram Pro] [JavaFX-Launcher] javafx                                   : Unsupported JavaFX configuration: classes were loaded from 'unnamed module @4b9e255'
+2026-09-09T19:42:16.287+01:00  INFO 4364 --- [StockCeram Pro] [JavaFX Application Thread] c.s.ui.controller.LoginController        : User logged in: admin [ADMIN]
+2026-09-09T19:42:16.475+01:00 ERROR 4364 --- [StockCeram Pro] [JavaFX Application Thread] c.s.ui.controller.MainController         : Error loading view: /fxml/Dashboard.fxml
+
+javafx.fxml.LoadException: 
+/C:/Users/Meskour/Downloads/StockCeram_Pro/target/classes/fxml/Dashboard.fxml
+
+	at javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2722) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2692) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531) ~[javafx-fxml-21.0.1-win.jar:na]
+	at com.stockceram.ui.controller.MainController.loadView(MainController.java:174) ~[classes/:na]
+	at com.stockceram.ui.controller.MainController.showDashboard(MainController.java:90) ~[classes/:na]
+	at com.stockceram.ui.controller.MainController.initialize(MainController.java:84) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) ~[javafx-base-21.0.1-win.jar:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2688) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531) ~[javafx-fxml-21.0.1-win.jar:na]
+	at com.stockceram.ui.controller.LoginController.openMainWindow(LoginController.java:112) ~[classes/:na]
+	at com.stockceram.ui.controller.LoginController.lambda$handleLogin$0(LoginController.java:77) ~[classes/:na]
+	at java.base/java.util.Optional.ifPresent(Optional.java:178) ~[na:na]
+	at com.stockceram.ui.controller.LoginController.lambda$handleLogin$1(LoginController.java:74) ~[classes/:na]
+	at com.sun.javafx.application.PlatformImpl.lambda$runLater$10(PlatformImpl.java:456) ~[javafx-graphics-21.0.1-win.jar:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) ~[na:na]
+	at com.sun.javafx.application.PlatformImpl.lambda$runLater$11(PlatformImpl.java:455) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.win.WinApplication._runLoop(Native Method) ~[javafx-graphics-21.0.1-win.jar:na]
+	at com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185) ~[javafx-graphics-21.0.1-win.jar:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: java.lang.reflect.InvocationTargetException: null
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:115) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72) ~[javafx-base-21.0.1-win.jar:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270) ~[javafx-base-21.0.1-win.jar:na]
+	at com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84) ~[javafx-fxml-21.0.1-win.jar:na]
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2688) ~[javafx-fxml-21.0.1-win.jar:na]
+	... 26 common frames omitted
+Caused by: java.lang.NullPointerException: Cannot invoke "javafx.scene.control.TableColumn.setCellValueFactory(javafx.util.Callback)" because "this.colAnnualYear" is null
+	at com.stockceram.ui.controller.DashboardController.setupTables(DashboardController.java:195) ~[classes/:na]
+	at com.stockceram.ui.controller.DashboardController.initialize(DashboardController.java:98) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	... 33 common frames omitted
+
+2026-09-09T19:45:47.741+01:00  INFO 4364 --- [StockCeram Pro] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T19:45:47.744+01:00  INFO 4364 --- [StockCeram Pro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown initiated...
+2026-09-09T19:45:47.773+01:00  INFO 4364 --- [StockCeram Pro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown completed.
+2026-09-09T19:45:58.058+01:00  INFO 3928 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Starting StockCeramApplication using Java 21.0.8 with PID 3928 (C:\Users\Meskour\Downloads\StockCeram_Pro\target\classes started by Meskour in C:\Users\Meskour\Downloads\StockCeram_Pro)
+2026-09-09T19:45:58.061+01:00 DEBUG 3928 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-09-09T19:45:58.063+01:00  INFO 3928 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-09-09T19:46:00.403+01:00  INFO 3928 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-09T19:46:00.602+01:00  INFO 3928 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 186 ms. Found 7 JPA repository interfaces.
+2026-09-09T19:46:02.017+01:00  INFO 3928 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-09-09T19:46:02.034+01:00  INFO 3928 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-09T19:46:02.035+01:00  INFO 3928 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-09-09T19:46:02.186+01:00  INFO 3928 --- [StockCeram Pro] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-09-09T19:46:02.187+01:00  INFO 3928 --- [StockCeram Pro] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3931 ms
+2026-09-09T19:46:02.646+01:00  INFO 3928 --- [StockCeram Pro] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-09-09T19:46:02.749+01:00  INFO 3928 --- [StockCeram Pro] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-09-09T19:46:02.815+01:00  INFO 3928 --- [StockCeram Pro] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-09-09T19:46:03.330+01:00  INFO 3928 --- [StockCeram Pro] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-09T19:46:03.385+01:00  INFO 3928 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Starting...
+2026-09-09T19:46:03.842+01:00  INFO 3928 --- [StockCeram Pro] [main] com.zaxxer.hikari.pool.HikariPool        : StockCeramPool - Added connection org.postgresql.jdbc.PgConnection@6736f40f
+2026-09-09T19:46:03.845+01:00  INFO 3928 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Start completed.
+2026-09-09T19:46:06.191+01:00  INFO 3928 --- [StockCeram Pro] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-09T19:46:06.418+01:00  INFO 3928 --- [StockCeram Pro] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T19:46:07.021+01:00  INFO 3928 --- [StockCeram Pro] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-09T19:46:09.765+01:00  WARN 3928 --- [StockCeram Pro] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-09T19:46:10.264+01:00  INFO 3928 --- [StockCeram Pro] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@43759560, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4913778f, org.springframework.security.web.context.SecurityContextHolderFilter@62d743a4, org.springframework.security.web.header.HeaderWriterFilter@4b5455c6, org.springframework.web.filter.CorsFilter@2571d0c, org.springframework.security.web.authentication.logout.LogoutFilter@462c407e, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@2e16c98b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5c4e96ec, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@a22be4c, org.springframework.security.web.session.SessionManagementFilter@ed24b1d, org.springframework.security.web.access.ExceptionTranslationFilter@705ba09a, org.springframework.security.web.access.intercept.AuthorizationFilter@4f98ae97]
+2026-09-09T19:46:10.943+01:00  INFO 3928 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-09-09T19:46:10.966+01:00  INFO 3928 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Started StockCeramApplication in 14.089 seconds (process running for 15.238)
+2026-09-09T19:46:11.112+01:00  INFO 3928 --- [StockCeram Pro] [main] com.stockceram.config.DataInitializer    : Users already exist, skipping initialization.
+2026-09-09T19:46:11.136+01:00  WARN 3928 --- [StockCeram Pro] [JavaFX-Launcher] javafx                                   : Unsupported JavaFX configuration: classes were loaded from 'unnamed module @4b9e255'
+2026-09-09T19:46:32.170+01:00  INFO 3928 --- [StockCeram Pro] [JavaFX Application Thread] c.s.ui.controller.LoginController        : User logged in: admin [ADMIN]
+2026-09-09T19:59:22.357+01:00  INFO 3928 --- [StockCeram Pro] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T19:59:22.375+01:00  INFO 3928 --- [StockCeram Pro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown initiated...
+2026-09-09T19:59:22.388+01:00  INFO 3928 --- [StockCeram Pro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown completed.
+2026-09-09T20:00:49.606+01:00  INFO 17092 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Starting StockCeramApplication using Java 21.0.8 with PID 17092 (C:\Users\Meskour\Downloads\StockCeram_Pro\target\classes started by Meskour in C:\Users\Meskour\Downloads\StockCeram_Pro)
+2026-09-09T20:00:49.609+01:00 DEBUG 17092 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-09-09T20:00:49.610+01:00  INFO 17092 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-09-09T20:00:51.953+01:00  INFO 17092 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-09T20:00:52.193+01:00  INFO 17092 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 225 ms. Found 7 JPA repository interfaces.
+2026-09-09T20:00:53.670+01:00  INFO 17092 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-09-09T20:00:53.689+01:00  INFO 17092 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-09T20:00:53.690+01:00  INFO 17092 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-09-09T20:00:53.857+01:00  INFO 17092 --- [StockCeram Pro] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-09-09T20:00:53.858+01:00  INFO 17092 --- [StockCeram Pro] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4098 ms
+2026-09-09T20:00:54.357+01:00  INFO 17092 --- [StockCeram Pro] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-09-09T20:00:54.496+01:00  INFO 17092 --- [StockCeram Pro] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-09-09T20:00:54.578+01:00  INFO 17092 --- [StockCeram Pro] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-09-09T20:00:55.103+01:00  INFO 17092 --- [StockCeram Pro] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-09T20:00:55.168+01:00  INFO 17092 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Starting...
+2026-09-09T20:00:55.625+01:00  INFO 17092 --- [StockCeram Pro] [main] com.zaxxer.hikari.pool.HikariPool        : StockCeramPool - Added connection org.postgresql.jdbc.PgConnection@1d226f27
+2026-09-09T20:00:55.628+01:00  INFO 17092 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Start completed.
+2026-09-09T20:00:58.340+01:00  INFO 17092 --- [StockCeram Pro] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-09T20:00:58.599+01:00  INFO 17092 --- [StockCeram Pro] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T20:00:59.296+01:00  INFO 17092 --- [StockCeram Pro] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-09T20:01:03.012+01:00  WARN 17092 --- [StockCeram Pro] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-09T20:01:03.744+01:00  INFO 17092 --- [StockCeram Pro] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3f31ff7a, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4f98ae97, org.springframework.security.web.context.SecurityContextHolderFilter@16ec1438, org.springframework.security.web.header.HeaderWriterFilter@113b38ca, org.springframework.web.filter.CorsFilter@27ad844d, org.springframework.security.web.authentication.logout.LogoutFilter@a674645, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4ba97a4, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@14ecd8d5, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@738f6e44, org.springframework.security.web.session.SessionManagementFilter@4b3a6383, org.springframework.security.web.access.ExceptionTranslationFilter@2f9419a4, org.springframework.security.web.access.intercept.AuthorizationFilter@7da1bf14]
+2026-09-09T20:01:04.347+01:00  INFO 17092 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-09-09T20:01:04.363+01:00  INFO 17092 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Started StockCeramApplication in 15.758 seconds (process running for 16.753)
+2026-09-09T20:01:04.990+01:00  INFO 17092 --- [StockCeram Pro] [main] com.stockceram.config.DataInitializer    : Users already exist, skipping initialization.
+2026-09-09T20:01:05.475+01:00  WARN 17092 --- [StockCeram Pro] [JavaFX-Launcher] javafx                                   : Unsupported JavaFX configuration: classes were loaded from 'unnamed module @4b9e255'
+2026-09-09T20:01:17.926+01:00  INFO 17092 --- [StockCeram Pro] [JavaFX Application Thread] c.s.ui.controller.LoginController        : User logged in: admin [ADMIN]
+2026-09-09T20:07:22.514+01:00  INFO 17092 --- [StockCeram Pro] [JavaFX Application Thread] c.s.service.impl.CustomerServiceImpl     : Customer created: Ahmed (0612450216)
+2026-09-09T20:11:23.262+01:00  INFO 17092 --- [StockCeram Pro] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T20:11:23.267+01:00  INFO 17092 --- [StockCeram Pro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown initiated...
+2026-09-09T20:11:23.278+01:00  INFO 17092 --- [StockCeram Pro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown completed.
+2026-09-09T20:11:33.073+01:00  INFO 15116 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Starting StockCeramApplication using Java 21.0.8 with PID 15116 (C:\Users\Meskour\Downloads\StockCeram_Pro\target\classes started by Meskour in C:\Users\Meskour\Downloads\StockCeram_Pro)
+2026-09-09T20:11:33.076+01:00 DEBUG 15116 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-09-09T20:11:33.078+01:00  INFO 15116 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-09-09T20:11:35.024+01:00  INFO 15116 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-09T20:11:35.213+01:00  INFO 15116 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 174 ms. Found 7 JPA repository interfaces.
+2026-09-09T20:11:36.651+01:00  INFO 15116 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-09-09T20:11:36.670+01:00  INFO 15116 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-09T20:11:36.671+01:00  INFO 15116 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-09-09T20:11:36.828+01:00  INFO 15116 --- [StockCeram Pro] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-09-09T20:11:36.829+01:00  INFO 15116 --- [StockCeram Pro] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3617 ms
+2026-09-09T20:11:37.276+01:00  INFO 15116 --- [StockCeram Pro] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-09-09T20:11:37.414+01:00  INFO 15116 --- [StockCeram Pro] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-09-09T20:11:37.506+01:00  INFO 15116 --- [StockCeram Pro] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-09-09T20:11:38.150+01:00  INFO 15116 --- [StockCeram Pro] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-09T20:11:38.203+01:00  INFO 15116 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Starting...
+2026-09-09T20:11:38.579+01:00  INFO 15116 --- [StockCeram Pro] [main] com.zaxxer.hikari.pool.HikariPool        : StockCeramPool - Added connection org.postgresql.jdbc.PgConnection@1d944fc0
+2026-09-09T20:11:38.582+01:00  INFO 15116 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Start completed.
+2026-09-09T20:11:41.097+01:00  INFO 15116 --- [StockCeram Pro] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-09T20:11:41.314+01:00  INFO 15116 --- [StockCeram Pro] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T20:11:41.818+01:00  INFO 15116 --- [StockCeram Pro] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-09T20:11:44.775+01:00  WARN 15116 --- [StockCeram Pro] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-09T20:11:45.295+01:00  INFO 15116 --- [StockCeram Pro] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7fb7be26, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7da1bf14, org.springframework.security.web.context.SecurityContextHolderFilter@275d46a8, org.springframework.security.web.header.HeaderWriterFilter@16fa5e34, org.springframework.web.filter.CorsFilter@32eb46d7, org.springframework.security.web.authentication.logout.LogoutFilter@64298cad, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@689c5fdc, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5bc971ef, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7d352874, org.springframework.security.web.session.SessionManagementFilter@b5ceafa, org.springframework.security.web.access.ExceptionTranslationFilter@2ac8f084, org.springframework.security.web.access.intercept.AuthorizationFilter@11c27ace]
+2026-09-09T20:11:45.712+01:00  INFO 15116 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-09-09T20:11:45.727+01:00  INFO 15116 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Started StockCeramApplication in 13.601 seconds (process running for 14.521)
+2026-09-09T20:11:45.841+01:00  INFO 15116 --- [StockCeram Pro] [main] com.stockceram.config.DataInitializer    : Users already exist, skipping initialization.
+2026-09-09T20:11:45.867+01:00  WARN 15116 --- [StockCeram Pro] [JavaFX-Launcher] javafx                                   : Unsupported JavaFX configuration: classes were loaded from 'unnamed module @4b9e255'
+2026-09-09T20:11:58.647+01:00  INFO 15116 --- [StockCeram Pro] [JavaFX Application Thread] c.s.ui.controller.LoginController        : User logged in: admin [ADMIN]
+2026-09-09T20:16:11.072+01:00  INFO 15116 --- [StockCeram Pro] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T20:16:11.076+01:00  INFO 15116 --- [StockCeram Pro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown initiated...
+2026-09-09T20:16:11.096+01:00  INFO 15116 --- [StockCeram Pro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown completed.
+2026-09-09T20:18:13.659+01:00  INFO 20740 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Starting StockCeramApplication using Java 21.0.8 with PID 20740 (C:\Users\Meskour\Downloads\StockCeram_Pro\target\classes started by Meskour in C:\Users\Meskour\Downloads\StockCeram_Pro)
+2026-09-09T20:18:13.662+01:00 DEBUG 20740 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-09-09T20:18:13.664+01:00  INFO 20740 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-09-09T20:18:15.671+01:00  INFO 20740 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-09T20:18:15.897+01:00  INFO 20740 --- [StockCeram Pro] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 211 ms. Found 7 JPA repository interfaces.
+2026-09-09T20:18:17.378+01:00  INFO 20740 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-09-09T20:18:17.399+01:00  INFO 20740 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-09T20:18:17.400+01:00  INFO 20740 --- [StockCeram Pro] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-09-09T20:18:17.564+01:00  INFO 20740 --- [StockCeram Pro] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-09-09T20:18:17.567+01:00  INFO 20740 --- [StockCeram Pro] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3784 ms
+2026-09-09T20:18:18.165+01:00  INFO 20740 --- [StockCeram Pro] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-09-09T20:18:18.352+01:00  INFO 20740 --- [StockCeram Pro] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-09-09T20:18:18.496+01:00  INFO 20740 --- [StockCeram Pro] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-09-09T20:18:19.026+01:00  INFO 20740 --- [StockCeram Pro] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-09T20:18:19.078+01:00  INFO 20740 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Starting...
+2026-09-09T20:18:19.461+01:00  INFO 20740 --- [StockCeram Pro] [main] com.zaxxer.hikari.pool.HikariPool        : StockCeramPool - Added connection org.postgresql.jdbc.PgConnection@12f9f896
+2026-09-09T20:18:19.464+01:00  INFO 20740 --- [StockCeram Pro] [main] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Start completed.
+2026-09-09T20:18:21.851+01:00  INFO 20740 --- [StockCeram Pro] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-09T20:18:22.082+01:00  INFO 20740 --- [StockCeram Pro] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T20:18:22.686+01:00  INFO 20740 --- [StockCeram Pro] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-09T20:18:25.833+01:00  WARN 20740 --- [StockCeram Pro] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-09-09T20:18:26.377+01:00  INFO 20740 --- [StockCeram Pro] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7d352874, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3f31ff7a, org.springframework.security.web.context.SecurityContextHolderFilter@5bc971ef, org.springframework.security.web.header.HeaderWriterFilter@55f4d7be, org.springframework.web.filter.CorsFilter@4f98ae97, org.springframework.security.web.authentication.logout.LogoutFilter@2203fa4c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@ed24b1d, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@4ba97a4, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@27ad844d, org.springframework.security.web.session.SessionManagementFilter@275d46a8, org.springframework.security.web.access.ExceptionTranslationFilter@42b59da6, org.springframework.security.web.access.intercept.AuthorizationFilter@7fb7be26]
+2026-09-09T20:18:26.801+01:00  INFO 20740 --- [StockCeram Pro] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-09-09T20:18:26.816+01:00  INFO 20740 --- [StockCeram Pro] [main] com.stockceram.StockCeramApplication     : Started StockCeramApplication in 14.09 seconds (process running for 15.22)
+2026-09-09T20:18:26.944+01:00  INFO 20740 --- [StockCeram Pro] [main] com.stockceram.config.DataInitializer    : Users already exist, skipping initialization.
+2026-09-09T20:18:26.968+01:00  WARN 20740 --- [StockCeram Pro] [JavaFX-Launcher] javafx                                   : Unsupported JavaFX configuration: classes were loaded from 'unnamed module @4b9e255'
+2026-09-09T20:18:38.405+01:00  INFO 20740 --- [StockCeram Pro] [JavaFX Application Thread] c.s.ui.controller.LoginController        : User logged in: admin [ADMIN]
+2026-09-09T20:19:30.166+01:00  INFO 20740 --- [StockCeram Pro] [JavaFX Application Thread] c.s.service.impl.SaleServiceImpl         : Sale created: FC2026090001 by admin — Total: 378.00 MAD — Remaining: 378.00 MAD
+2026-09-09T20:28:36.334+01:00  INFO 20740 --- [StockCeram Pro] [JavaFX Application Thread] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-09-09T20:28:36.363+01:00  INFO 20740 --- [StockCeram Pro] [JavaFX Application Thread] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown initiated...
+2026-09-09T20:28:36.379+01:00  INFO 20740 --- [StockCeram Pro] [JavaFX Application Thread] com.zaxxer.hikari.HikariDataSource       : StockCeramPool - Shutdown completed.
+2026-09-09T20:28:38.454+01:00  WARN 20740 --- [StockCeram Pro] [pool-2-thread-1] c.s.ui.controller.MainController         : Could not check low stock
+
+org.springframework.transaction.CannotCreateTransactionException: Could not open JPA EntityManager for transaction
+	at org.springframework.orm.jpa.JpaTransactionManager.doBegin(JpaTransactionManager.java:466) ~[spring-orm-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:531) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.getTransaction(AbstractPlatformTransactionManager.java:405) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.createTransactionIfNecessary(TransactionAspectSupport.java:610) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:379) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:717) ~[spring-aop-6.1.1.jar:6.1.1]
+	at com.stockceram.service.impl.ProductServiceImpl$$SpringCGLIB$$0.countLowStockProducts(<generated>) ~[classes/:na]
+	at com.stockceram.ui.controller.MainController.checkLowStock(MainController.java:206) ~[classes/:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: java.lang.IllegalStateException: EntityManagerFactory is closed
+	at org.hibernate.internal.SessionFactoryImpl.validateNotClosed(SessionFactoryImpl.java:640) ~[hibernate-core-6.3.1.Final.jar:6.3.1.Final]
+	at org.hibernate.internal.SessionFactoryImpl.createEntityManager(SessionFactoryImpl.java:698) ~[hibernate-core-6.3.1.Final.jar:6.3.1.Final]
+	at org.hibernate.internal.SessionFactoryImpl.createEntityManager(SessionFactoryImpl.java:157) ~[hibernate-core-6.3.1.Final.jar:6.3.1.Final]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.createNativeEntityManager(AbstractEntityManagerFactoryBean.java:584) ~[spring-orm-6.1.1.jar:6.1.1]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.invokeProxyMethod(AbstractEntityManagerFactoryBean.java:487) ~[spring-orm-6.1.1.jar:6.1.1]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean$ManagedEntityManagerFactoryInvocationHandler.invoke(AbstractEntityManagerFactoryBean.java:733) ~[spring-orm-6.1.1.jar:6.1.1]
+	at jdk.proxy2/jdk.proxy2.$Proxy138.createNativeEntityManager(Unknown Source) ~[na:na]
+	at org.springframework.orm.jpa.JpaTransactionManager.createEntityManagerForTransaction(JpaTransactionManager.java:484) ~[spring-orm-6.1.1.jar:6.1.1]
+	at org.springframework.orm.jpa.JpaTransactionManager.doBegin(JpaTransactionManager.java:409) ~[spring-orm-6.1.1.jar:6.1.1]
+	... 16 common frames omitted
+

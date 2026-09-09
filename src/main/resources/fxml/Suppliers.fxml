@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.stockceram.ui.controller.SuppliersController"
+      styleClass="page-root" spacing="16">
+    <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="12">
+        <Label text="🏭 Gestion des Fournisseurs" styleClass="page-title"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="+ Nouveau Fournisseur" onAction="#showAddDialog"
+                styleClass="btn-primary" fx:id="btnAdd"/>
+    </HBox>
+
+    <HBox spacing="12" alignment="CENTER_LEFT" styleClass="toolbar">
+        <TextField fx:id="searchField" promptText="🔍 Rechercher..." prefWidth="280"
+                   onKeyReleased="#onSearch"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label fx:id="totalLabel" styleClass="count-label"/>
+    </HBox>
+
+    <TableView fx:id="suppliersTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colCode"    text="Code"         prefWidth="100"/>
+            <TableColumn fx:id="colName"    text="Nom"          prefWidth="200"/>
+            <TableColumn fx:id="colPhone"   text="Téléphone"    prefWidth="120"/>
+            <TableColumn fx:id="colEmail"   text="Email"        prefWidth="180"/>
+            <TableColumn fx:id="colContact" text="Contact"      prefWidth="130"/>
+            <TableColumn fx:id="colProducts" text="Produits"    prefWidth="70"/>
+            <TableColumn fx:id="colStatus"  text="Statut"       prefWidth="80"/>
+            <TableColumn fx:id="colActions" text="Actions"      prefWidth="100"/>
+        </columns>
+        <placeholder>
+            <Label text="Aucun fournisseur enregistré"/>
+        </placeholder>
+    </TableView>
+</VBox>

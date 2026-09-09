@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.stockceram.ui.controller.StockMovementsController"
+      styleClass="page-root" spacing="16">
+    <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="12">
+        <Label text="📈 Mouvements de Stock" styleClass="page-title"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="🔄 Actualiser" onAction="#refresh" styleClass="btn-secondary"/>
+    </HBox>
+
+    <HBox spacing="12" alignment="CENTER_LEFT" styleClass="toolbar">
+        <DatePicker fx:id="fromDate" promptText="Date début"/>
+        <DatePicker fx:id="toDate"   promptText="Date fin"/>
+        <Button text="Filtrer" onAction="#filterByDate" styleClass="btn-secondary"/>
+        <ComboBox fx:id="typeFilter" promptText="Type de mouvement" prefWidth="200"
+                  onAction="#onTypeFilter"/>
+        <TextField fx:id="searchField" promptText="🔍 Rechercher produit..." prefWidth="220"
+                   onKeyReleased="#onSearch"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label fx:id="totalLabel" styleClass="count-label"/>
+    </HBox>
+
+    <TableView fx:id="movementsTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colDate"      text="Date / Heure"    prefWidth="150"/>
+            <TableColumn fx:id="colType"      text="Type"            prefWidth="140"/>
+            <TableColumn fx:id="colProduct"   text="Produit"         prefWidth="200"/>
+            <TableColumn fx:id="colRef"       text="Référence"       prefWidth="100"/>
+            <TableColumn fx:id="colQty"       text="Quantité"        prefWidth="90"/>
+            <TableColumn fx:id="colBefore"    text="Stock Avant"     prefWidth="100"/>
+            <TableColumn fx:id="colAfter"     text="Stock Après"     prefWidth="100"/>
+            <TableColumn fx:id="colReference" text="N° Facture/Réf." prefWidth="130"/>
+            <TableColumn fx:id="colReason"    text="Raison"          prefWidth="180"/>
+            <TableColumn fx:id="colUser"      text="Effectué par"    prefWidth="120"/>
+        </columns>
+        <placeholder>
+            <Label text="Aucun mouvement de stock trouvé"/>
+        </placeholder>
+    </TableView>
+
+</VBox>

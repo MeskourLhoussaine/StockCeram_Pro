@@ -1,0 +1,66 @@
+spring:
+  application:
+    name: StockCeram Pro
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/stockceram_db
+    username: ${DB_USERNAME:stockceram_user}
+    password: ${DB_PASSWORD:stockceram_pass}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      connection-timeout: 20000
+      maximum-pool-size: 10
+      minimum-idle: 5
+      idle-timeout: 300000
+      pool-name: StockCeramPool
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        # dialect supprimé — Hibernate le détecte automatiquement (PostgreSQL)
+        format_sql: true
+        jdbc:
+          batch_size: 20
+        order_inserts: true
+        order_updates: true
+
+server:
+  port: 8080
+  error:
+    include-message: always
+    include-binding-errors: always
+
+logging:
+  level:
+    root: INFO
+    com.stockceram: DEBUG
+    org.springframework.security: INFO
+  file:
+    name: logs/stockceram.log
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB
+      max-history: 30
+
+stockceram:
+  app:
+    name: "StockCeram Pro"
+    version: "1.0.0"
+    store:
+      name: "Votre Magasin"
+      address: "Adresse du Magasin, Maroc"
+      phone: "+212 5XX-XXXXXX"
+      email: "contact@stockceram.ma"
+      ice: "000000000000000"
+      rc: "12345"
+  security:
+    password-strength-min: 8
+  reports:
+    output-dir: ${user.home}/StockCeramPro/reports
+    logo-path: classpath:static/images/logo.png
+  pagination:
+    default-page-size: 20
+    max-page-size: 100

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.stockceram.ui.controller.MainController"
+            styleClass="main-root">
+
+    <!-- TOP BAR -->
+    <top>
+        <HBox styleClass="top-bar" alignment="CENTER_LEFT" spacing="16">
+            <padding><Insets top="0" bottom="0" left="20" right="20"/></padding>
+
+            <Label text="🏺 ChakourCeram " styleClass="app-brand"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <!-- Low stock alert badge -->
+            <HBox fx:id="lowStockAlertBox" styleClass="alert-badge" alignment="CENTER"
+                  spacing="6" visible="false">
+                <Label text="⚠" style="-fx-font-size:14px;"/>
+                <Label fx:id="lowStockBadge" text="0 produits en rupture"/>
+            </HBox>
+
+            <Separator orientation="VERTICAL"/>
+
+            <!-- User info -->
+            <VBox alignment="CENTER_RIGHT" spacing="2">
+                <Label fx:id="userNameLabel" styleClass="user-name"/>
+                <Label fx:id="userRoleLabel" styleClass="user-role"/>
+            </VBox>
+
+            <Button text="Déconnexion" onAction="#handleLogout" styleClass="btn-logout"/>
+        </HBox>
+    </top>
+
+    <!-- SIDEBAR + CONTENT -->
+    <center>
+        <HBox>
+            <!-- Sidebar Navigation -->
+            <VBox styleClass="sidebar" prefWidth="220" spacing="4">
+                <padding><Insets top="20" bottom="20" left="10" right="10"/></padding>
+
+                <Label text="NAVIGATION" styleClass="sidebar-section-label"/>
+
+                <Button fx:id="btnDashboard" text="📊  Tableau de Bord"
+                        onAction="#showDashboard"
+                        styleClass="sidebar-btn"
+                        maxWidth="Infinity"/>
+
+                <Label text="GESTION" styleClass="sidebar-section-label"/>
+
+                <Button fx:id="btnProducts" text="📦  Produits"
+                         onAction="#showProducts"
+                         styleClass="sidebar-btn"
+                         maxWidth="Infinity"/>
+
+                                 <Button fx:id="btnSales" text="🧾  Ventes"
+                                         onAction="#showSales"
+                                         styleClass="sidebar-btn"
+                                         maxWidth="Infinity"/>
+
+                                 <Button fx:id="btnSuppliers" text="🏭  Fournisseurs"
+                                 onAction="#showSuppliers"
+                                 styleClass="sidebar-btn"
+                                 maxWidth="Infinity"/>
+
+                                 <Button fx:id="btnCustomers" text="👥  Clients"
+                         onAction="#showCustomers"
+                         styleClass="sidebar-btn"
+                         maxWidth="Infinity"/>
+
+                 <Button fx:id="btnStock" text="📈  Mouvements Stock"
+                                         onAction="#showStockMovements"
+                                         styleClass="sidebar-btn"
+                                         maxWidth="Infinity"/>
+
+                                 <Region VBox.vgrow="ALWAYS"/>
+
+                <!--   Admin only section -->
+                <VBox fx:id="adminSection" spacing="4">
+                    <Label text="ADMINISTRATION" styleClass="sidebar-section-label"/>
+                    <Button fx:id="btnUsers" text="👤  Utilisateurs"
+                            onAction="#showUsers"
+                            styleClass="sidebar-btn"
+                            maxWidth="Infinity"/>
+                </VBox>
+
+                <Separator/>
+
+                <Label fx:id="versionLabel" text="v1.0.0" styleClass="sidebar-version"/>
+            </VBox>
+
+            <!-- Main Content Area -->
+            <StackPane fx:id="contentArea" HBox.hgrow="ALWAYS"
+                       styleClass="content-area">
+                <!-- Content loaded dynamically -->
+                <Label text="Chargement..." styleClass="loading-label"/>
+            </StackPane>
+        </HBox>
+    </center>
+
+    <!-- STATUS BAR -->
+    <bottom>
+        <HBox styleClass="status-bar" alignment="CENTER_LEFT" spacing="16">
+            <padding><Insets top="4" bottom="4" left="16" right="16"/></padding>
+            <Label fx:id="statusLabel" text="Prêt" styleClass="status-text"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="dateTimeLabel" styleClass="status-text"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

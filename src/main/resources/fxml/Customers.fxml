@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.stockceram.ui.controller.CustomersController"
+      styleClass="page-root" spacing="16">
+    <padding><Insets top="24" bottom="24" left="24" right="24"/></padding>
+
+    <!-- Titre + bouton Ajouter -->
+    <HBox alignment="CENTER_LEFT" spacing="12">
+        <Label text="👥 Gestion des Clients" styleClass="page-title"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button fx:id="btnAddCustomer" text="+ Nouveau Client"
+                onAction="#showAddCustomerDialog"
+                styleClass="btn-primary"/>
+    </HBox>
+
+    <!-- Toolbar filtres -->
+    <HBox spacing="12" alignment="CENTER_LEFT" styleClass="toolbar">
+        <TextField fx:id="searchField"
+                   promptText="🔍 Rechercher par nom ou téléphone…"
+                   prefWidth="300"
+                   onKeyReleased="#onSearch"/>
+        <ComboBox fx:id="debtFilter" promptText="Filtre dette" prefWidth="160"
+                  onAction="#onDebtFilter"/>
+        <Button text="🔄 Actualiser" onAction="#refresh" styleClass="btn-secondary"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label fx:id="totalLabel" styleClass="count-label"/>
+    </HBox>
+
+    <!-- Table clients -->
+    <TableView fx:id="customersTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colName"    text="Nom"         prefWidth="170"/>
+            <TableColumn fx:id="colPhone"   text="Téléphone"   prefWidth="120"/>
+            <TableColumn fx:id="colEmail"   text="Email"       prefWidth="170"/>
+            <TableColumn fx:id="colAddress" text="Adresse"     prefWidth="180"/>
+            <TableColumn fx:id="colMargin"  text="Marge %"     prefWidth="75"/>
+            <TableColumn fx:id="colDebt"    text="Dette (MAD)" prefWidth="115"/>
+            <TableColumn fx:id="colStatus"  text="Statut"      prefWidth="85"/>
+            <TableColumn fx:id="colActions" text="Actions"     prefWidth="230"/>
+        </columns>
+        <placeholder>
+            <Label text="Aucun client enregistré"/>
+        </placeholder>
+    </TableView>
+
+    <!-- Pagination -->
+    <HBox alignment="CENTER">
+        <Pagination fx:id="pagination" pageCount="1"/>
+    </HBox>
+
+</VBox>

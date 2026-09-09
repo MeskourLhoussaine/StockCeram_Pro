@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.image.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.stockceram.ui.controller.LoginController"
+           styleClass="login-root">
+
+    <VBox styleClass="login-container" maxWidth="400" maxHeight="520"
+          alignment="CENTER" spacing="0" >
+
+        <!-- Logo / Header -->
+        <VBox styleClass="login-header" alignment="CENTER" spacing="8">
+            <padding><Insets top="30" bottom="20" left="30" right="30"/></padding>
+            <Label text="🏺" style="-fx-font-size: 50px;"/>
+            <Label text=" " styleClass="login-title"/>
+            <Label text="" styleClass="login-subtitle"/>
+        </VBox>
+
+        <!-- Form -->
+        <VBox styleClass="login-form" spacing="16">
+            <padding><Insets top="30" bottom="30" left="30" right="30"/></padding>
+
+            <Label text="Connexion" styleClass="section-label"/>
+
+            <VBox spacing="6">
+                <Label text="Nom d'utilisateur" styleClass="field-label"/>
+                <TextField fx:id="usernameField"
+                           promptText="Entrez votre nom d'utilisateur"
+                           styleClass="text-field-modern"/>
+            </VBox>
+
+            <VBox spacing="6">
+                <Label text="Mot de passe" styleClass="field-label"/>
+                <PasswordField fx:id="passwordField"
+                              promptText="Entrez votre mot de passe"
+                              styleClass="text-field-modern"/>
+            </VBox>
+
+            <Label fx:id="errorLabel" styleClass="error-label" visible="false"
+                   wrapText="true"/>
+
+            <Button fx:id="loginButton"
+                    text="Se connecter"
+                    onAction="#handleLogin"
+                    styleClass="btn-primary"
+                    maxWidth="Infinity"
+                    defaultButton="true"/>
+
+        </VBox>
+
+        <!-- Footer -->
+        <HBox alignment="CENTER">
+            <padding><Insets bottom="20"/></padding>
+            <Label text="" styleClass="login-footer"/>
+        </HBox>
+
+    </VBox>
+</StackPane>
